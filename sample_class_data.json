@@ -1,0 +1,84 @@
+{
+  "exportDate": "2025-10-22T20:45:42.929Z",
+  "totalStudents": 6,
+  "students": [
+    {
+      "name": "Alice Johnson",
+      "subjects": {
+        "math": 95,
+        "english": 88,
+        "science": 92,
+        "social": 90,
+        "language": 94
+      },
+      "totalMarks": 459,
+      "averageMarks": 91.8,
+      "grade": "A+"
+    },
+    {
+      "name": "Bob Smith",
+      "subjects": {
+        "math": 78,
+        "english": 82,
+        "science": 75,
+        "social": 80,
+        "language": 85
+      },
+      "totalMarks": 400,
+      "averageMarks": 80,
+      "grade": "A"
+    },
+    {
+      "name": "Charlie Brown",
+      "subjects": {
+        "math": 65,
+        "english": 70,
+        "science": 68,
+        "social": 72,
+        "language": 69
+      },
+      "totalMarks": 344,
+      "averageMarks": 68.8,
+      "grade": "C"
+    },
+    {
+      "name": "Diana Prince",
+      "subjects": {
+        "math": 88,
+        "english": 91,
+        "science": 87,
+        "social": 89,
+        "language": 92
+      },
+      "totalMarks": 447,
+      "averageMarks": 89.4,
+      "grade": "A"
+    },
+    {
+      "name": "Edward Wilson",
+      "subjects": {
+        "math": 45,
+        "english": 52,
+        "science": 48,
+        "social": 50,
+        "language": 55
+      },
+      "totalMarks": 250,
+      "averageMarks": 50,
+      "grade": "E"
+    },
+    {
+      "name": "Fiona Davis",
+      "subjects": {
+        "math": 25,
+        "english": 30,
+        "science": 28,
+        "social": 35,
+        "language": 32
+      },
+      "totalMarks": 150,
+      "averageMarks": 30,
+      "grade": "F"
+    }
+  ]
+}

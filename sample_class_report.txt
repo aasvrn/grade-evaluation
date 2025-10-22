@@ -1,0 +1,26 @@
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                              CLASS REPORT                                    ║
+╠══════════════════════════════════════════════════════════════════════════════╣
+║ Total Students:   6                                                      ║
+║ Class Average:   68.33%                                                ║
+║ Highest Score:   91.80%                                                ║
+║ Lowest Score:    30.00%                                                 ║
+║                                                                              ║
+║ GRADE DISTRIBUTION:                                                          ║
+║ A+:   1 students ( 16.7%)                                        ║
+║ A :   2 students ( 33.3%)                                        ║
+║ B :   0 students (  0.0%)                                        ║
+║ C :   1 students ( 16.7%)                                        ║
+║ E :   1 students ( 16.7%)                                        ║
+║ F :   1 students ( 16.7%)                                        ║
+║                                                                              ║
+║ INDIVIDUAL STUDENT RESULTS:                                                  ║
+╠══════════════════════════════════════════════════════════════════════════════╣
+║  1. Alice Johnson        | Total: 459 | Avg:  91.80% | Grade: A+ ║
+║  2. Diana Prince         | Total: 447 | Avg:  89.40% | Grade: A  ║
+║  3. Bob Smith            | Total: 400 | Avg:  80.00% | Grade: A  ║
+║  4. Charlie Brown        | Total: 344 | Avg:  68.80% | Grade: C  ║
+║  5. Edward Wilson        | Total: 250 | Avg:  50.00% | Grade: E  ║
+║  6. Fiona Davis          | Total: 150 | Avg:  30.00% | Grade: F  ║
+╚══════════════════════════════════════════════════════════════════════════════╝
